@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>⚡ Electricity Billing System</h1>
+        <p>Calculate electricity usage and generate your bill</p>
+    </header>
+
+    <div class="content">
+
+        <!-- Customer Details -->
+        <section class="card">
+            <h2>Customer Details</h2>
+
+            <div class="form-group">
+                <label>Customer Name</label>
+                <input type="text" id="customerName" placeholder="Enter customer name">
+            </div>
+
+            <div class="form-group">
+                <label>Account Number</label>
+                <input type="text" id="accountNumber" placeholder="Enter account number">
+            </div>
+
+            <div class="form-group">
+                <label>Previous Meter Reading</label>
+                <input type="number" id="previousReading" placeholder="Enter previous reading">
+            </div>
+
+            <div class="form-group">
+                <label>Current Meter Reading</label>
+                <input type="number" id="currentReading" placeholder="Enter current reading">
+            </div>
+
+            <button onclick="calculateBill()">Calculate Bill</button>
+            <button class="clear-btn" onclick="clearForm()">Clear</button>
+        </section>
+
+        <!-- Bill -->
+        <section class="card bill-card">
+            <h2>Electricity Bill</h2>
+
+            <div id="bill">
+                <p class="empty">Enter customer details and calculate the bill.</p>
+            </div>
+
+            <button id="printBtn" onclick="printBill()" style="display:none;">
+                🖨 Print Bill
+            </button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Electricity Billing System</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
